@@ -16,69 +16,69 @@ return [
         'path' => './assets/app.js',
         'entrypoint' => true,
     ],
-    '@hotwired/stimulus' => [
-        'version' => '3.2.2',
-    ],
     '@symfony/stimulus-bundle' => [
         'path' => './vendor/symfony/stimulus-bundle/assets/dist/loader.js',
+    ],
+    '@hotwired/stimulus' => [
+        'version' => '3.2.2',
     ],
     '@hotwired/turbo' => [
         'version' => '8.0.23',
     ],
     '@fortawesome/fontawesome-free/css/fontawesome.min.css' => [
-        'version' => '6.5.2',
+        'version' => '7.3.1',
         'type' => 'css',
     ],
     '@fortawesome/fontawesome-free/css/solid.min.css' => [
-        'version' => '6.5.2',
+        'version' => '7.3.1',
         'type' => 'css',
     ],
     '@fontsource/fraunces/latin-400.css' => [
-        'version' => '5.3.0',
+        'version' => '5.3.2',
         'type' => 'css',
     ],
     '@fontsource/fraunces/latin-500.css' => [
-        'version' => '5.3.0',
+        'version' => '5.3.2',
         'type' => 'css',
     ],
     '@fontsource/fraunces/latin-700.css' => [
-        'version' => '5.3.0',
+        'version' => '5.3.2',
         'type' => 'css',
     ],
     '@fontsource/fraunces/latin-ext-400.css' => [
-        'version' => '5.3.0',
+        'version' => '5.3.2',
         'type' => 'css',
     ],
     '@fontsource/fraunces/latin-ext-500.css' => [
-        'version' => '5.3.0',
+        'version' => '5.3.2',
         'type' => 'css',
     ],
     '@fontsource/fraunces/latin-ext-700.css' => [
-        'version' => '5.3.0',
+        'version' => '5.3.2',
         'type' => 'css',
     ],
     '@fontsource/source-sans-3/latin-400.css' => [
-        'version' => '5.3.1',
+        'version' => '5.3.2',
         'type' => 'css',
     ],
     '@fontsource/source-sans-3/latin-600.css' => [
-        'version' => '5.3.1',
+        'version' => '5.3.2',
         'type' => 'css',
     ],
     '@fontsource/source-sans-3/latin-700.css' => [
-        'version' => '5.3.1',
+        'version' => '5.3.2',
         'type' => 'css',
     ],
     '@fontsource/source-sans-3/latin-ext-400.css' => [
-        'version' => '5.3.1',
+        'version' => '5.3.2',
         'type' => 'css',
     ],
     '@fontsource/source-sans-3/latin-ext-600.css' => [
-        'version' => '5.3.1',
+        'version' => '5.3.2',
         'type' => 'css',
     ],
     '@fontsource/source-sans-3/latin-ext-700.css' => [
-        'version' => '5.3.1',
+        'version' => '5.3.2',
         'type' => 'css',
     ],
 ];

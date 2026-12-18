@@ -12,3 +12,12 @@ sensiolabs_minify:
         # Requis aussi en prod (Docker build + entrypoint asset-map:compile).
         download_binary: true
         download_directory: '%kernel.project_dir%/var/minify'
+
+when@test:
+    sensiolabs_minify:
+        asset_mapper:
+            # Les tests n'ont pas besoin d'assets minifiés : évite le téléchargement
+            # du binaire via l'API GitHub (rate limit en CI).
+            enabled: false
+        minify:
+            download_binary: false
